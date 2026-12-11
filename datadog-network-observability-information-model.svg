@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="560" viewBox="0 0 680 560" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Datadog Network Observability information model</title>
+<desc>Four stacked layers: telemetry sources, information model, tagging model and outcomes, with governance across all layers.</desc>
+<rect width="680" height="560" fill="#FFFFFF"/>
+<text x="40" y="26" font-size="18" font-weight="500" fill="#2C2C2A">Datadog Network Observability information model</text>
+<rect x="40" y="50" width="600" height="92" rx="12" fill="#FAECE7" stroke="#993C1D" stroke-width="0.5"/>
+<text x="56" y="68" font-size="14" font-weight="500" fill="#712B13" dominant-baseline="central">Outcomes</text>
+<text x="624" y="68" font-size="12" fill="#993C1D" text-anchor="end" dominant-baseline="central">Operate, alert, attribute</text>
+<rect x="56" y="82" width="127" height="48" rx="8" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.5"/>
+<text x="119.5" y="98" font-size="14" font-weight="500" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">Dashboards</text>
+<text x="119.5" y="116" font-size="12" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">Template variables</text>
+<rect x="203" y="82" width="127" height="48" rx="8" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.5"/>
+<text x="266.5" y="98" font-size="14" font-weight="500" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">Monitors</text>
+<text x="266.5" y="116" font-size="12" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">Alert routing</text>
+<rect x="350" y="82" width="127" height="48" rx="8" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.5"/>
+<text x="413.5" y="98" font-size="14" font-weight="500" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">Access control</text>
+<text x="413.5" y="116" font-size="12" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">Team scoping</text>
+<rect x="497" y="82" width="127" height="48" rx="8" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.5"/>
+<text x="560.5" y="98" font-size="14" font-weight="500" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">Cost attribution</text>
+<text x="560.5" y="116" font-size="12" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">By team, site</text>
+<rect x="40" y="154" width="600" height="92" rx="12" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.5"/>
+<text x="56" y="172" font-size="14" font-weight="500" fill="#3C3489" dominant-baseline="central">Tagging model</text>
+<text x="624" y="172" font-size="12" fill="#534AB7" text-anchor="end" dominant-baseline="central">Make data filterable</text>
+<rect x="56" y="186" width="127" height="48" rx="8" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.5"/>
+<text x="119.5" y="202" font-size="14" font-weight="500" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">Location</text>
+<text x="119.5" y="220" font-size="12" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">site, region, env</text>
+<rect x="203" y="186" width="127" height="48" rx="8" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.5"/>
+<text x="266.5" y="202" font-size="14" font-weight="500" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">Role</text>
+<text x="266.5" y="220" font-size="12" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">device_role, vendor</text>
+<rect x="350" y="186" width="127" height="48" rx="8" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.5"/>
+<text x="413.5" y="202" font-size="14" font-weight="500" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">Ownership</text>
+<text x="413.5" y="220" font-size="12" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">team, criticality</text>
+<rect x="497" y="186" width="127" height="48" rx="8" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.5"/>
+<text x="560.5" y="202" font-size="14" font-weight="500" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">Auto tags</text>
+<text x="560.5" y="220" font-size="12" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">device_namespace</text>
+<rect x="40" y="258" width="600" height="92" rx="12" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+<text x="56" y="276" font-size="14" font-weight="500" fill="#085041" dominant-baseline="central">Information model</text>
+<text x="624" y="276" font-size="12" fill="#0F6E56" text-anchor="end" dominant-baseline="central">Model the network</text>
+<rect x="56" y="290" width="127" height="48" rx="8" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.5"/>
+<text x="119.5" y="306" font-size="14" font-weight="500" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">Device</text>
+<text x="119.5" y="324" font-size="12" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">Router, switch, FW</text>
+<rect x="203" y="290" width="127" height="48" rx="8" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.5"/>
+<text x="266.5" y="306" font-size="14" font-weight="500" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">Interface</text>
+<text x="266.5" y="324" font-size="12" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">Port, uplink</text>
+<rect x="350" y="290" width="127" height="48" rx="8" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.5"/>
+<text x="413.5" y="306" font-size="14" font-weight="500" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">Site and link</text>
+<text x="413.5" y="324" font-size="12" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">Location, circuit</text>
+<rect x="497" y="290" width="127" height="48" rx="8" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.5"/>
+<text x="560.5" y="306" font-size="14" font-weight="500" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">Service</text>
+<text x="560.5" y="324" font-size="12" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">App on the path</text>
+<rect x="40" y="362" width="600" height="92" rx="12" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="56" y="380" font-size="14" font-weight="500" fill="#444441" dominant-baseline="central">Telemetry sources</text>
+<text x="624" y="380" font-size="12" fill="#5F5E5A" text-anchor="end" dominant-baseline="central">Collect the signals</text>
+<rect x="56" y="394" width="127" height="48" rx="8" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.5"/>
+<text x="119.5" y="410" font-size="14" font-weight="500" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">NDM</text>
+<text x="119.5" y="428" font-size="12" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">SNMP, traps, API</text>
+<rect x="203" y="394" width="127" height="48" rx="8" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.5"/>
+<text x="266.5" y="410" font-size="14" font-weight="500" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">NetFlow</text>
+<text x="266.5" y="428" font-size="12" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">Flow records</text>
+<rect x="350" y="394" width="127" height="48" rx="8" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.5"/>
+<text x="413.5" y="410" font-size="14" font-weight="500" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">Network Path</text>
+<text x="413.5" y="428" font-size="12" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">Hop-by-hop paths</text>
+<rect x="497" y="394" width="127" height="48" rx="8" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.5"/>
+<text x="560.5" y="410" font-size="14" font-weight="500" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">CNM</text>
+<text x="560.5" y="428" font-size="12" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">Cloud, host traffic</text>
+<rect x="40" y="466" width="600" height="44" rx="12" fill="#FFFFFF" stroke="#888780" stroke-width="0.5" stroke-dasharray="4 4"/>
+<text x="340" y="480" font-size="14" font-weight="500" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">Governance across all layers</text>
+<text x="340" y="498" font-size="12" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">Tag dictionary, CMDB source of truth, enforcement, cardinality limits</text>
+</svg>
